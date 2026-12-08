@@ -4,7 +4,7 @@
 
 🎨 I build intuitive, responsive interfaces using React, Next.js, TypeScript, and Tailwind CSS.
 
-⚙️ Beyond the UI, I develop backend systems and REST APIs using Python, Node.js, Express.js, Fastify, and FastAPI.
+⚙️ Beyond the UI, I develop backend systems and REST APIs using Python, Node.js, Fastify, and FastAPI.
 
 🗄️ I work with PostgreSQL, MySQL, MongoDB, and AWS DynamoDB, using Prisma and Drizzle ORM for database integration.
 
