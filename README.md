@@ -12,9 +12,6 @@
 
 🚀 From service management platforms to real-time communication and interactive learning applications, I enjoy solving practical problems through code.
 
-🧠 My approach: **Thoughtful UI. Reliable Backend. Meaningful Solutions.**
-
-🌱 Always exploring, experimenting, and building better things.
 ---
 
 ## 🌐 Socials:
