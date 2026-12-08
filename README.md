@@ -2,28 +2,36 @@
 <h1 align="center">💫 About Me</h1>
 
 <p align="center">
-  👋 Hey, I'm <strong>Veeramani N</strong> — a Full Stack Developer who enjoys turning ideas into functional web experiences.
+  👋 Hey, I'm <strong>Veeramani N</strong> — a Full Stack Developer<br/>
+  who enjoys turning ideas into functional web experiences.
 </p>
 
 <p align="center">
-  🎨 I build intuitive, responsive interfaces using React, Next.js, TypeScript, and Tailwind CSS.
+  🎨 I build intuitive and responsive interfaces using<br/>
+  React, Next.js, TypeScript, and Tailwind CSS.
 </p>
 
 <p align="center">
-  ⚙️ Beyond the UI, I develop backend systems and REST APIs using Python, Node.js, Fastify, and FastAPI.
+  ⚙️ I develop backend systems and REST APIs using<br/>
+  Python, Node.js, Fastify, and FastAPI.
 </p>
 
 <p align="center">
-  🗄️ I work with PostgreSQL, MySQL, MongoDB, and AWS DynamoDB, using Prisma and Drizzle ORM for database integration.
+  🗄️ I work with PostgreSQL, MySQL, MongoDB, and AWS DynamoDB,<br/>
+  using Prisma and Drizzle ORM for database integration.
 </p>
 
 <p align="center">
-  🔌 I enjoy connecting frontend and backend systems, designing API workflows, and building real-time application features.
+  🔌 I enjoy connecting frontend and backend systems,<br/>
+  designing API workflows, and building real-time applications.
 </p>
 
 <p align="center">
-  🚀 From service management platforms to real-time communication and interactive learning applications, I enjoy solving practical problems through code.
+  🚀 I love solving practical problems through code,<br/>
+  from service management platforms to real-time communication<br/>
+  and interactive learning applications.
 </p>
+
 
 ---
 
